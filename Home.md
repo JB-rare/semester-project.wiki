@@ -3,8 +3,8 @@
 ### Basic Task Flow(create sub-pages as needed):
 
 _Data Cleaning and Prep_
-*If needed, discuss how to deal with missing values
-*Split training/test data
+* *If needed, discuss how to deal with missing values
+* *Split training/test data
 
 _Exploratory Data Analysis_
      *Univariate statistics
