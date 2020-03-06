@@ -21,4 +21,3 @@ _Determine Classification Approach_
 * ID likely classifiers to try 
 * Ensemble approach? 
 
-**Key Question** Since our motivation is to identify mis-rated reviews, how do we determine good/bad reviews for classification purposes? Treat it as an unsupervised task and go with the words/word combo valences?  Use the original number rating anyway since those reviews may end up as misclassified anyway?  Something else?  
